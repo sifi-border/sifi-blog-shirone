@@ -205,6 +205,11 @@ let pendingSchemeKey = "";
  *   inputs have changed again by then.
  */
 export function applyCurrentScheme(): void {
+	// sifi-blog: fuwari-colors.css steps aside once a visitor picks another scheme.
+	document.documentElement.toggleAttribute(
+		"data-scheme-picked",
+		getStyle() !== getDefaultStyle() || getSpec() !== getDefaultSpec(),
+	);
 	const root = document.querySelector(":root") as HTMLElement | null;
 	if (!root) return;
 

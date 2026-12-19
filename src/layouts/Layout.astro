@@ -42,6 +42,7 @@ import {
 import { resolvePageWidth } from "../utils/responsive-utils";
 import "../styles/main.css";
 import "../styles/font-faces.css";
+import "../styles/fuwari-colors.css";
 
 interface Props {
 	title?: string;
@@ -218,6 +219,10 @@ const defaultSchemeStyle = createDefaultSchemeStyle();
 			document.documentElement.setAttribute('data-theme', isDark ? darkTheme : lightTheme);
 			const hue = readPreference('hue') || configHue;
 			document.documentElement.style.setProperty('--hue', hue);
+			// sifi-blog: same flag as applyCurrentScheme, set before first paint.
+			document.documentElement.toggleAttribute('data-scheme-picked',
+				(readPreference(schemeRestore.styleKey) || schemeRestore.defaultStyle) !== schemeRestore.defaultStyle ||
+				(readPreference(schemeRestore.specKey) || schemeRestore.defaultSpec) !== schemeRestore.defaultSpec);
 			// A visitor who picked their own colors gets them from the cache that
 			// theme-utils keeps, so the first paint is already right and the color
 			// engine is not downloaded. A miss leaves the site default in place and
