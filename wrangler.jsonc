@@ -1,6 +1,7 @@
 {
 	"name": "sifi-blog-shirone",
 	"compatibility_date": "2026-12-19",
+	"workers_dev": false,
 	"preview_urls": true,
 	"previews": {},
 	"assets": {
