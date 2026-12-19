@@ -331,15 +331,15 @@ const defaultSchemeStyle = createDefaultSchemeStyle();
 		html[data-wallpaper-mode="banner"] body[data-banner-has-desktop="true"] #top-row { height: calc(var(--banner-stage-height) - 4.5rem); }
 	}
 	@media (max-width: 1023.98px) {
-		:root { --banner-stage-height: max(70vh, 28rem); }
+		:root { --banner-stage-height: max(45vh, 18rem); } /* sifi-blog: 70-75vh in Shirone */
 		@media (max-width: 479.98px) { :root { --banner-panel-overlap: var(--m3e-space-2); } }
 		@media (min-width: 480px) and (max-width: 767.98px) { :root { --banner-panel-overlap: var(--m3e-space-2); } }
 		html[data-wallpaper-mode="banner"] body[data-current-page="home"][data-banner-has-mobile="true"] #main-layout { top: var(--banner-content-top); }
 		html[data-wallpaper-mode="banner"] body[data-current-page="home"][data-banner-has-mobile="true"] #top-row { height: calc(var(--banner-stage-height) - 4.5rem); }
 		body[data-banner-layout="compact"] #top-row { height: auto; }
 	}
-	@media (min-width: 480px) and (max-width: 767.98px) { :root { --banner-stage-height: max(75vh, 31.25rem); } }
-	@media (min-width: 768px) and (max-width: 1023.98px) { :root { --banner-stage-height: max(70vh, 31.25rem); } }
+	@media (min-width: 480px) and (max-width: 767.98px) { :root { --banner-stage-height: max(45vh, 20rem); } }
+	@media (min-width: 768px) and (max-width: 1023.98px) { :root { --banner-stage-height: max(45vh, 20rem); } }
 </style>
 
 <script>

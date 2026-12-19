@@ -31,6 +31,7 @@ On a hosting platform, set `CONTENT_REPO_URL` to `https://x-access-token:<TOKEN>
 - Bluesky reactions under posts with a `bsky` URL (`src/components/organisms/comment/Bluesky*`)
 - Japanese font stack (`src/styles/font-faces.css`)
 - Colors of the previous blog until a visitor picks another palette style (`src/styles/fuwari-colors.css`, `data-scheme-picked`)
+- Lower banner (`src/constants/constants.ts`, `src/layouts/Layout.astro`)
 - Wider chess boards on phones (`src/styles/markdown/generic.styl`)
 - Demo content, upstream CI and Dependabot are removed. Dependency updates come with Shirone
 
