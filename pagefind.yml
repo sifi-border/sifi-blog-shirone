@@ -4,3 +4,6 @@ exclude_selectors:
   - "[data-pagefind-ignore]"
   - ".search-panel"
   - "#search-panel"
+
+# The UI is English and posts are Japanese; keep them in one index.
+force_language: ja
