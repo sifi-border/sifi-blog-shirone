@@ -3,6 +3,8 @@ import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import {
 	comparePublicationEntries,
+	formatCalendarDate,
+	formatInstantDateInSiteTimeZone,
 	validatePublicationMetadata,
 } from "@utils/content-date";
 import { assertMarkdownExtensionsVisible } from "@utils/markdown-extensions.mjs";
@@ -45,7 +47,13 @@ const warnedUnknownSeries = new Set<string>();
 // // Retrieve posts and sort them by publication date
 async function getRawSortedPosts(): Promise<CollectionEntry<"posts">[]> {
 	const allBlogPosts = await getCollection("posts", ({ data }) => {
-		return import.meta.env.PROD ? data.draft !== true : true;
+		if (!import.meta.env.PROD) return true;
+		// Posts dated after today (site time zone) stay hidden until a build on that day.
+		return (
+			data.draft !== true &&
+			formatCalendarDate(data.published) <=
+				formatInstantDateInSiteTimeZone(new Date())
+		);
 	});
 
 	for (const post of allBlogPosts) validatePublicationMetadata(post);

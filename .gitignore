@@ -77,3 +77,11 @@ artifacts/lighthouse/*
 
 # generated AI skills plugin packages
 artifacts/shirone-ai-*
+
+# written by `pnpm content:sync` from the content repo
+/src/content/
+/src/assets/images/
+/src/user/user-config.ts
+/src/config/FooterConfig.html
+
+mise*.toml

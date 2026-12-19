@@ -63,6 +63,12 @@ const postsCollection = defineCollection({
 		passwordHint: z.string().optional().default(""),
 		hideHomeContent: z.boolean().optional().default(true),
 
+		/** Bluesky の告知ポスト URL。あれば記事下に反応を表示 */
+		bsky: z
+			.string()
+			.regex(/^https:\/\/bsky\.app\/profile\/[^/]+\/post\/[^/?#]+$/)
+			.optional(),
+
 		/* Post alias & custom permalink */
 		alias: z.string().optional(),
 		permalink: z.string().optional(),
