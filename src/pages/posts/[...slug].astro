@@ -12,7 +12,6 @@ import PostMetadata from "@components/molecules/PostMeta.astro";
 import SeriesCard from "@components/molecules/SeriesCard.astro";
 import ArticleDiscovery from "@components/organisms/ArticleDiscovery.astro";
 import ArticleShare from "@components/organisms/ArticleShare.svelte";
-import BlueskySection from "@components/organisms/comment/BlueskySection.astro";
 import CommentSection from "@components/organisms/comment/CommentSection.astro";
 import EncryptedContent from "@components/organisms/EncryptedContent.astro";
 import UmamiStats from "@components/organisms/UmamiStats.astro";
@@ -383,8 +382,6 @@ const jsonLd = {
 
 		</Card>
     </div>
-
-    <BlueskySection url={entry.data.bsky} class="onload-animation" />
 
     <CommentSection
         context={{
