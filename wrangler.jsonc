@@ -1,6 +1,8 @@
 {
 	"name": "sifi-blog-shirone",
 	"compatibility_date": "2026-12-19",
+	"preview_urls": true,
+	"previews": {},
 	"assets": {
 		"directory": "./dist",
 		"not_found_handling": "404-page"
