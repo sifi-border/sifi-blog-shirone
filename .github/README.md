@@ -1,5 +1,7 @@
 # sifi-blog
 
+[![Cloudflare Pages](https://img.shields.io/github/check-runs/sifi-border/sifi-blog-shirone/main?nameFilter=Cloudflare%20Pages&label=Cloudflare%20Pages&logo=cloudflare&logoColor=F38020&labelColor=1D1D1D)](https://blog.sifi-border.net/)
+
 The theme and build of [blog.sifi-border.net](https://blog.sifi-border.net/), based on [Shirone](https://github.com/LyraVoid/Shirone). The upstream README is kept in [README.md](../README.md).
 
 Posts and all settings live in the private repo `sifi-border/sifi-blog-content`. This repo only holds Shirone plus the changes listed below.
